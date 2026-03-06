@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Prefinal_Babasa</string>
+    <string name="user_name">\@micollelb</string>
+    <string name="wallet_balance">Wallet balance</string>
+    <string name="back_icon_desc">back icon desc</string>
+    <string name="assign">Assign</string>
+    <string name="wallet">Wallet</string>
+    <string name="savings">Savings</string>
+    <string name="credit">Credit</string>
+    <string name="loans">Loans</string>
+    <string name="bank_transfer">Bank Transfer</string>
+    <string name="raffle_promo">Raffle Promo</string>
+    <string name="crypto">Crypto</string>
+    <string name="reffer_earn"><![CDATA[Reffer & Earn]]></string>
+
+
+</resources>
